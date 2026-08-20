@@ -1,0 +1,38 @@
+# Luis Juncal
+
+> Senior software engineer specialising in AI and LLM systems. Advises and builds
+> for companies on a B2B basis, alongside a full-time role at Wand AI.
+
+Luis Juncal is a senior software engineer based in Spain with nearly a decade of
+experience building backend systems in Go, Python and SQL on AWS and Kubernetes.
+His current focus is AI: LLM pipelines, AI agents and agentic infrastructure, and
+the engineering required to run these systems reliably in production.
+
+He currently works at Wand AI, which builds agentic AI infrastructure for large
+enterprises. Previously he was a senior engineer at Stacklok, the AI infrastructure
+company founded by the co-creators of Kubernetes, where he worked on ToolHive, their
+open source platform for running Model Context Protocol (MCP) servers. Earlier roles
+include RITMO (fintech payments and lending infrastructure), Equidam (startup
+valuation platform), and secure backend systems for the United Nations. He holds a
+BSc in Computer Science and an MSc in Cybersecurity and Privacy.
+
+## Services
+
+- **Technical Consulting**: architecture reviews, technical strategy, and a second
+  opinion on expensive technical decisions, including unblocking stalled projects.
+- **AI & LLM Engineering**: LLM pipelines, agents and tool integrations,
+  evaluation, and production infrastructure for AI systems.
+- **Backend & Cloud Engineering**: APIs, data pipelines and distributed systems in
+  Go, Python and SQL on AWS and Kubernetes, including observability and reliability.
+
+## Contact
+
+- Book a call: https://cal.com/luisjuncal
+- Email: luisjuncaldev@gmail.com
+- LinkedIn: https://www.linkedin.com/in/luisjuncal/
+- GitHub: https://github.com/lujunsan
+
+## Languages
+
+The site is available in English at https://luisjuncal.dev/ and in Spanish at
+https://luisjuncal.dev/es/. Luis works in English, Spanish and Galician.

@@ -32,6 +32,7 @@ jobs:
           cp index.html styles.css llms.txt robots.txt sitemap.xml CNAME _site/
           cp -r img _site/
           cp -r es _site/
+          cp -r princesita _site/
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5

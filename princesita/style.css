@@ -1,0 +1,85 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #0f1633;
+  overflow: hidden;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  font-family: "Fredoka", sans-serif;
+}
+
+#game {
+  position: fixed;
+  inset: 0;
+}
+
+/* ---------- Controles táctiles ---------- */
+#touch {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 5;
+}
+#touch.hidden { display: none; }
+
+.pad {
+  position: absolute;
+  bottom: max(18px, env(safe-area-inset-bottom));
+  display: flex;
+  gap: 16px;
+  pointer-events: auto;
+}
+.pad.left  { left:  max(20px, env(safe-area-inset-left)); }
+.pad.right { right: max(24px, env(safe-area-inset-right)); }
+
+#touch button {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 3px solid rgba(255, 255, 255, 0.75);
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+  font-size: 30px;
+  font-family: sans-serif;
+  touch-action: none;
+  outline: none;
+  padding: 0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+#touch #btn-jump {
+  width: 100px;
+  height: 100px;
+  font-size: 38px;
+  background: rgba(255, 110, 175, 0.4);
+}
+#touch button.on {
+  background: rgba(255, 255, 255, 0.5);
+  transform: scale(0.94);
+}
+
+/* ---------- Aviso de girar el móvil ---------- */
+#rotate {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  background: linear-gradient(#22306e, #6b5fa8);
+  color: #fff;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 24px;
+}
+#rotate .icon {
+  font-size: 64px;
+  animation: spin 2s ease-in-out infinite;
+}
+@keyframes spin {
+  0%, 30% { transform: rotate(0deg); }
+  60%, 100% { transform: rotate(-90deg); }
+}
+@media (orientation: portrait) and (pointer: coarse) {
+  #rotate { display: flex; }
+}
